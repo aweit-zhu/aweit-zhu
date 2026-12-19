@@ -1,0 +1,30 @@
+### 商用軟體太貴、人工作業太多？讓系統替你省錢。
+
+我是**朱偉誌（阿偉）**，7 年以上經驗的資深 Java 全端工程師，專做**製造業與零售業**的企業系統：ERP 報表、PLM 整合、流程自動化。
+
+- 🏭 在上市製造業自建 RPA 平台，取代 2 套商用授權（約 NT$48 萬），獲選 **2022 績優員工**
+- 🛒 開發並維運大型連鎖零售業的商品主檔系統：商品、促銷、檔期、DM
+- 🔧 Spring Boot · Angular／Vue／React · Oracle／PostgreSQL · Docker／K8s · Jenkins
+- 📜 SCJP、OCWCD、SCBCD
+
+#### 我能幫你做的事
+
+| 服務 | 內容 |
+| --- | --- |
+| 企業系統開發 | 內部管理後台、ERP 周邊系統、自訂報表、簽核流程 |
+| 流程自動化 | RPA、排程作業、檔案自動匯入、系統間資料串接 |
+| 系統健檢 | 程式碼與架構健檢、效能調校、CI/CD 導入 |
+
+#### 精選作品
+
+| 專案 | 說明 |
+| --- | --- |
+| [lifelong-learning-portal](https://github.com/aweit-zhu/lifelong-learning-portal) | 多語系線上學習平台（Vue3＋Quasar），[線上 Demo](https://aweit-zhu.github.io/lifelong-learning-portal/) |
+| [SpringBatchDemo](https://github.com/aweit-zhu/SpringBatchDemo) | Spring Batch 自動讀取 SFTP 上的 CSV 並匯入資料庫，取代人工下載與登打 |
+| [spring-keycloak-demo](https://github.com/aweit-zhu/spring-keycloak-demo) | Keycloak 單一登入，串接公司 LDAP 帳號 |
+| [token-project](https://github.com/aweit-zhu/token-project) | RS256 JWT 簽發服務＋JWKS 公鑰端點 |
+| [jenkins-kubernetes-deployment](https://github.com/aweit-zhu/jenkins-kubernetes-deployment) | Jenkins Pipeline 自動部署到 Kubernetes |
+
+#### 聯絡我
+
+📧 aa4192696@gmail.com　｜　📝 技術部落格：https://aweit-zhu.github.io

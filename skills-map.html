@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>技能地圖</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<!-- 用來產生 skills-map.png：以 Chrome 開啟後截圖（寬 820px、2 倍解析度） -->
+<style>
+:root{--bg:#f2f1ec;--paper:#fff;--text:#1f1f1c;--muted:#5f5e58;--line:#e2dfd8;--accent:#2f6f5e;--accent-soft:#e3efea;--accent-ink:#fff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper)}
+body{font-family:"Noto Sans TC",sans-serif;color:var(--text);width:820px;padding:20px 22px}
+h1{font-size:17px;margin:0 0 12px;display:flex;justify-content:space-between;align-items:center}
+.skillmap{display:grid;grid-template-columns:1fr 180px;gap:10px}
+.layers{display:grid;gap:7px}
+.layer{display:grid;grid-template-columns:72px 1fr;align-items:center;gap:10px;background:var(--bg);border-radius:8px;padding:8px 10px}
+.layer.main{background:var(--accent-soft);box-shadow:inset 4px 0 0 var(--accent)}
+.ln{font-size:14px;font-weight:700;line-height:1.25}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+i{font-style:normal;font-size:13.5px;line-height:1.6;padding:0 10px;border-radius:99px;border:1px solid var(--accent);color:var(--accent);background:var(--paper)}
+i.core{background:var(--accent);color:var(--accent-ink);font-weight:700}
+.domain{display:flex;flex-direction:column;gap:7px;border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.dm{display:grid;font-size:13px;line-height:1.45;padding-top:7px;border-top:1px dashed var(--line)}
+.dm b{font-size:14px}
+.dm span{color:var(--muted)}
+.legend{display:flex;gap:8px}
+</style>
+</head>
+<body>
+  <h1>技能地圖<span class="legend"><i class="core">實戰主力</i><i>有實務經驗</i></span></h1>
+  <div class="skillmap">
+    <div class="layers">
+      <div class="layer"><span class="ln">前端</span><div class="chips"><i class="core">Angular</i><i class="core">Vue3・Quasar</i><i>React</i><i>TypeScript</i></div></div>
+      <div class="layer main"><span class="ln">後端</span><div class="chips"><i class="core">Java</i><i class="core">Spring Boot</i><i>Spring Batch</i><i>Spring Security</i><i>JPA・MyBatis</i></div></div>
+      <div class="layer"><span class="ln">資料庫</span><div class="chips"><i class="core">Oracle</i><i>PostgreSQL</i><i>MySQL</i><i>Redis</i></div></div>
+      <div class="layer"><span class="ln">整合與<br>自動化</span><div class="chips"><i class="core">RPA・Selenium</i><i>Keycloak SSO</i><i>JWT</i><i>SFTP 檔案交換</i></div></div>
+      <div class="layer"><span class="ln">DevOps</span><div class="chips"><i class="core">Jenkins</i><i>Docker</i><i>Kubernetes</i><i>GitLab CI</i><i>SonarQube</i></div></div>
+    </div>
+    <div class="domain">
+      <div class="ln">產業知識</div>
+      <div class="dm"><b>製造業</b><span>PLM（PTC Windchill）<br>ERP 報表</span></div>
+      <div class="dm"><b>零售業</b><span>商品主檔<br>促銷・檔期・DM</span></div>
+      <div class="dm"><b>認證</b><span>SCJP（OCPJP）<br>OCWCD</span></div>
+    </div>
+  </div>
+</body>
+</html>

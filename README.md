@@ -2,10 +2,10 @@
 
 我是**朱偉誌（阿偉）**，7 年以上經驗的資深 Java 全端工程師，專做**製造業與零售業**的企業系統：ERP 報表、PLM 整合、流程自動化。
 
-- 🏭 在上市製造業自建 RPA 平台，取代 2 套商用授權（約 NT$48 萬），獲選 **2022 績優員工**
+- 🏭 在上市製造業自建 RPA 平台取代商用軟體，獲選 **2022 績優員工**
 - 🛒 開發並維運大型連鎖零售業的商品主檔系統：商品、促銷、檔期、DM
-- 🔧 Spring Boot · Angular／Vue／React · Oracle／PostgreSQL · Docker／K8s · Jenkins
-- 📜 SCJP（OCPJP）、OCWCD
+
+<img src="skills-map.png" alt="技能地圖：前端 Angular、Vue3；後端 Java、Spring Boot；資料庫 Oracle；整合與自動化 RPA；DevOps Jenkins；產業知識：製造業、零售業" width="820">
 
 #### 我能幫你做的事
 

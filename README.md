@@ -20,6 +20,7 @@
 
 | 專案 | 說明 |
 | --- | --- |
+| ⭐ [rpa-scheduler](https://github.com/aweit-zhu/rpa-scheduler) | RPA 排程管理平台：機器人依排程登入網站、下載資料並匯入系統，失敗自動重試並留下截圖（Spring Boot＋Playwright＋Vue3） |
 | [lifelong-learning-portal](https://github.com/aweit-zhu/lifelong-learning-portal) | 多語系線上學習平台（Vue3＋Quasar），[線上 Demo](https://aweit-zhu.github.io/lifelong-learning-portal/) |
 | [SpringBatchDemo](https://github.com/aweit-zhu/SpringBatchDemo) | Spring Batch 自動讀取 SFTP 上的 CSV 並匯入資料庫，取代人工下載與登打 |
 | [spring-keycloak-demo](https://github.com/aweit-zhu/spring-keycloak-demo) | Keycloak 單一登入，串接公司 LDAP 帳號 |

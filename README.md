@@ -5,7 +5,7 @@
 - 🏭 在上市製造業自建 RPA 平台，取代 2 套商用授權（約 NT$48 萬），獲選 **2022 績優員工**
 - 🛒 開發並維運大型連鎖零售業的商品主檔系統：商品、促銷、檔期、DM
 - 🔧 Spring Boot · Angular／Vue／React · Oracle／PostgreSQL · Docker／K8s · Jenkins
-- 📜 SCJP、OCWCD、SCBCD
+- 📜 SCJP（OCPJP）、OCWCD
 
 #### 我能幫你做的事
 
